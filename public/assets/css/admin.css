@@ -1,0 +1,104 @@
+/* ============================================================================
+   The Brand's Store — Admin Console Stylesheet
+   ============================================================================ */
+:root {
+  --tbs-admin-sidebar: #141416;
+  --tbs-admin-accent: #C59B5F;
+  --tbs-admin-bg: #F6F5F2;
+  --tbs-admin-card: #FFFFFF;
+  --tbs-admin-border: #E5E1D8;
+}
+
+body {
+  background-color: var(--tbs-admin-bg);
+  font-family: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+  color: #1A1A1D;
+}
+
+.admin-wrapper {
+  display: flex;
+  min-height: 100vh;
+}
+
+.admin-sidebar {
+  width: 260px;
+  background-color: var(--tbs-admin-sidebar);
+  color: #D9D5CD;
+  flex-shrink: 0;
+  display: flex;
+  flex-direction: column;
+}
+
+.admin-sidebar .nav-link {
+  color: #B9B4AA;
+  padding: 0.65rem 1.15rem;
+  border-radius: 6px;
+  margin: 0.12rem 0.75rem;
+  font-size: 0.88rem;
+  font-weight: 500;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  transition: all 0.18s ease;
+}
+
+.admin-sidebar .nav-link:hover {
+  color: #FAF8F5;
+  background-color: rgba(255, 255, 255, 0.06);
+}
+
+.admin-sidebar .nav-link.active {
+  color: #141416;
+  background-color: var(--tbs-admin-accent);
+  font-weight: 600;
+}
+
+.admin-main {
+  flex: 1;
+  min-width: 0;
+  display: flex;
+  flex-direction: column;
+}
+
+.admin-topbar {
+  background: #FFFFFF;
+  border-bottom: 1px solid var(--tbs-admin-border);
+  padding: 0.85rem 1.5rem;
+}
+
+.admin-card {
+  background: var(--tbs-admin-card);
+  border: 1px solid var(--tbs-admin-border);
+  border-radius: 8px;
+  box-shadow: 0 2px 10px rgba(20, 20, 22, 0.03);
+}
+
+.kpi-card {
+  border-left: 3px solid var(--tbs-admin-accent);
+}
+
+.kpi-value {
+  font-size: 1.55rem;
+  font-weight: 700;
+  color: #141416;
+}
+
+@media (max-width: 991.98px) {
+  .admin-sidebar {
+    position: fixed;
+    left: -265px;
+    top: 0;
+    bottom: 0;
+    z-index: 1050;
+    transition: left 0.25s ease;
+  }
+  .admin-sidebar.show {
+    left: 0;
+  }
+}
+
+@media print {
+  .no-print {
+    display: none !important;
+  }
+}

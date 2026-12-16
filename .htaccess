@@ -1,0 +1,19 @@
+# Root Apache configuration for XAMPP convenience
+# Blocks direct HTTP access to sensitive framework/config files and routes requests into public/
+Options -Indexes
+
+<FilesMatch "^\.(env|git|htaccess)">
+    Require all denied
+</FilesMatch>
+
+<IfModule mod_rewrite.c>
+    RewriteEngine On
+
+    # Block direct browser access to internal folders
+    RewriteRule ^(app|database|tests|vendor|writable)/ - [F,L]
+    RewriteRule ^(composer\.(json|lock)|spark|env|phpunit\.xml\.dist)$ - [F,L]
+
+    # Forward all requests into public/ if Apache DocumentRoot is the project root
+    RewriteCond %{REQUEST_URI} !/public/
+    RewriteRule ^(.*)$ public/$1 [L,QSA]
+</IfModule>

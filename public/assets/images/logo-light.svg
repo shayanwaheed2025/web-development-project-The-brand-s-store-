@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 56" width="320" height="56" role="img" aria-label="The Brand's Store">
+  <defs>
+    <linearGradient id="tbsGoldLight" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#E2C28A"/>
+      <stop offset="50%" stop-color="#C59B5F"/>
+      <stop offset="100%" stop-color="#A88044"/>
+    </linearGradient>
+  </defs>
+  <!-- Architectural Monogram Crest -->
+  <g transform="translate(2, 4)">
+    <rect x="0" y="0" width="48" height="48" rx="4" fill="#FAF8F5" fill-opacity="0.08" stroke="url(#tbsGoldLight)" stroke-width="1.3"/>
+    <rect x="4" y="4" width="40" height="40" rx="2" fill="none" stroke="url(#tbsGoldLight)" stroke-width="0.9" opacity="0.7"/>
+    <path d="M24 10 L35 19 L24 28 L13 19 Z" fill="none" stroke="url(#tbsGoldLight)" stroke-width="1.2" opacity="0.9"/>
+    <text x="24" y="34" text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="15" font-weight="700" letter-spacing="1.5" fill="#FAF8F5">TBS</text>
+  </g>
+  <!-- Brand Wordmark -->
+  <g transform="translate(64, 26)">
+    <text x="0" y="0" font-family="Georgia, 'Times New Roman', serif" font-size="19" font-weight="700" letter-spacing="2.4" fill="#FAF8F5">THE BRAND'S STORE</text>
+    <line x1="0" y1="8" x2="246" y2="8" stroke="url(#tbsGoldLight)" stroke-width="1" opacity="0.7"/>
+    <text x="0" y="21" font-family="Arial, Helvetica, sans-serif" font-size="8.5" font-weight="600" letter-spacing="3.6" fill="#C59B5F">TAILORED ESSENTIALS &amp; APPAREL</text>
+  </g>
+</svg>

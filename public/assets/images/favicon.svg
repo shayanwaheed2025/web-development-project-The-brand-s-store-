@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" width="64" height="64" role="img" aria-label="TBS">
+  <rect x="2" y="2" width="60" height="60" rx="8" fill="#141416"/>
+  <rect x="7" y="7" width="50" height="50" rx="4" fill="none" stroke="#C59B5F" stroke-width="1.8"/>
+  <path d="M32 14 L46 25 L32 36 L18 25 Z" fill="none" stroke="#C59B5F" stroke-width="1.6"/>
+  <text x="32" y="47" text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="18" font-weight="700" letter-spacing="1.5" fill="#FAF8F5">TBS</text>
+</svg>
